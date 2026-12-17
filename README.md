@@ -86,3 +86,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Troubleshoot the loading overlay
+
+[script.js](script.js) hides `#preloader` on the window's `load` event. If the loading screen stays visible while changing the demo, inspect whether the script and its `#preloader` element in [index.html](index.html) are still present, and whether page resources have finished loading.
