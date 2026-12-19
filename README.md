@@ -86,3 +86,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Avoid overwriting scroll-controlled transforms
+
+[script.js](script.js) writes an inline transform on each marked parallax layer on scroll. When adding a rotation or another static visual effect, apply it to a child or wrapper instead of a competing transform rule on the same layer. Inspect transforms in DevTools before and after scrolling.
