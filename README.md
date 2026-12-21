@@ -86,3 +86,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Isolate the backdrop asset from the scroll logic
+
+The illustration layers in [style.css](style.css) request remote PNGs and JPEGs. A layer can move correctly while remaining visually blank if its image request fails. Inspect the computed `background-image` and its Network request before changing the movement logic.
