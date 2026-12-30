@@ -86,3 +86,9 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Separate the empty media frame from the hero
+
+[index.html](index.html) places a 560 × 315 iframe with an empty `src` before `#hero`. This creates a media-sized box without a configured player and can push the parallax scene down (or overflow a narrow screen). Remove the unused placeholder from a derivative or configure a valid responsive embed; compare the hero’s initial top position with and without the frame.
+
+Source-level review; browser behavior not tested.
