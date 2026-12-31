@@ -86,3 +86,9 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Synchronize layers on initial load
+
+[script.js](script.js) updates layer offsets only inside a scroll-event listener. If a browser restores a previously scrolled position on reload, the first painted offsets can still be their CSS defaults until another scroll event occurs. In a derivative, put the calculation in a reusable function and run it once after mounting, then on scroll. Compare a fresh top-of-page load against a restored mid-article load.
+
+Source-level review; browser behavior not tested.
