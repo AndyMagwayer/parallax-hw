@@ -86,3 +86,9 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
+
+## Correct the missing stylesheet reference
+
+The first local stylesheet link in [index.html](index.html) requests `main.css`, but the tracked local stylesheet is [style.css](style.css), which the document also links. A failed `main.css` request is not evidence that the background-image URLs or scroll script failed. Remove the stale reference in a derivative, then use the browser Network panel to confirm a successful local stylesheet load without that extra 404.
+
+Source-level review; browser behavior not tested.
